@@ -1,0 +1,32 @@
+{
+  "codex": [
+    "codex",
+    "exec",
+    "--sandbox",
+    "workspace-write",
+    "-"
+  ],
+  "claude": [
+    "claude",
+    "-p",
+    "--tools",
+    "Read,Glob,Grep",
+    "--disallowedTools",
+    "mcp__*"
+  ],
+  "opencode": [
+    "opencode",
+    "run",
+    "{prompt}"
+  ],
+  "helium": [
+    "helium",
+    "run",
+    "{prompt}"
+  ],
+  "agy": [
+    "agy",
+    "-p",
+    "{prompt}"
+  ]
+}
